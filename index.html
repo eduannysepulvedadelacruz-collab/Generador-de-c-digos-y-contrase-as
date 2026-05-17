@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SecurePass 2FA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app grid">
+
+    <h1>🔐 SecurePass 2FA</h1>
+    <p class="sub">Protege tus cuentas con seguridad real</p>
+
+    <div class="fila-superior">
+
+      
+        <div class="card">
+            <h2>Generador de Contraseña</h2>
+            <button onclick="generarPassword()">Generar</button>
+            <div class="resultado" id="passwordGenerada">------</div>
+        </div>
+
+        
+        <div class="card">
+            <h2>Código 2FA</h2>
+            <button onclick="generarCodigo()">Generar</button>
+            <div class="resultado" id="codigo">------</div>
+        </div>
+
+       
+        <div class="card">
+            <h2>Aprende Seguridad</h2>
+            <ul>
+                <li>No repitas contraseñas</li>
+                <li>Usa 2FA siempre</li>
+                <li>No hagas clic en enlaces sospechosos</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="fila-inferior">
+
+      
+        <div class="card diferencia">
+            <h2>🌟 ¿Por qué SecurePass 2FA es diferente?</h2>
+
+            <h3>Apps comunes</h3>
+            <ul class="lista-roja">
+                <li>Solo generan códigos</li>
+                <li>No explican qué es 2FA</li>
+                <li>No enseñan seguridad</li>
+            </ul>
+
+            <h3>SecurePass 2FA</h3>
+            <ul class="lista-verde">
+                <li>Educa al usuario</li>
+                <li>Todo en una sola app</li>
+                <li>Alertas inteligentes</li>
+            </ul>
+
+            <p class="frase">
+                “No solo protegemos cuentas, educamos.”
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
